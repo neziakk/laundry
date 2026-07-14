@@ -1,0 +1,4 @@
+[2026-04-28 19:05:22] TO:09121005458 MSG:Hi jia young, your laundry order #4 is now READY for pickup.
+[2026-04-28 19:20:21] TO:09094438147 MSG:Hi keith young, your laundry order #5 is now READY for pickup.
+[2026-04-29 02:40:33] TO:09094438144 MSG:Hi james karl young, your laundry order #6 is now READY for pickup.
+[2026-04-29 02:41:03] TO:09121005458 MSG:Hi jia young, your laundry order #7 is now READY for pickup.

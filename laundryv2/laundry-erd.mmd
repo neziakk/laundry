@@ -1,0 +1,66 @@
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--o{ ORDER_ITEMS : contains
+    ORDERS ||--|| PAYMENTS : paid_by
+    ORDERS ||--o{ INVENTORY_LOGS : consumes
+    SERVICES ||--o{ ORDERS : defines_pricing
+
+    CUSTOMERS {
+        int customer_id PK
+        string name
+        string contact_number
+    }
+
+    ORDERS {
+        int order_id PK
+        int customer_id FK
+        decimal total_weight
+        enum service_type
+        decimal total_price
+        enum status
+        datetime date_created
+    }
+
+    ORDER_ITEMS {
+        int item_id PK
+        int order_id FK
+        string description
+        decimal weight
+    }
+
+    SERVICES {
+        int service_id PK
+        enum service_name
+        decimal price_per_kilo
+    }
+
+    INVENTORY {
+        int inventory_id PK
+        string item_name
+        decimal quantity
+        string unit
+    }
+
+    USERS {
+        int user_id PK
+        string username
+        string password
+        enum role
+    }
+
+    PAYMENTS {
+        int payment_id PK
+        int order_id FK
+        decimal amount_paid
+        decimal change_amount
+        string payment_method
+        datetime payment_date
+    }
+
+    INVENTORY_LOGS {
+        int log_id PK
+        int order_id FK
+        string item_name
+        decimal quantity_used
+        datetime date_logged
+    }
